@@ -147,3 +147,9 @@ footer.site a.li-follow,footer.site a.li-follow span{color:#0a4f96}
 @media(max-width:900px){.sitesearch{order:3;flex:1 1 100%;max-width:none}.sitesearch .ss-toggle{display:inline-block;position:absolute;right:0;top:-2.4rem}.sitesearch .ss-field{display:none}.sitesearch.open .ss-field{display:block}.ss-results{min-width:0}}
 .ss-results a strong{color:#0b1220}
 .collectnote{background:#eef4fb;border-left:4px solid #2b95ff;padding:.2rem 1rem;margin:1rem 0;border-radius:6px}.collectnote p{margin:.6rem 0;font-size:.95rem}
+.searchrow{background:#0c1118;padding:.45rem 0;border-bottom:1px solid #1f2a3a}
+.searchrow .wrap{display:block}
+.searchrow .sitesearch{max-width:36rem;width:100%;margin:0 auto;flex:none}
+.searchrow .sitesearch .ss-field{display:block}
+.searchrow .ss-toggle{display:none!important}
+@media(max-width:900px){.searchrow .sitesearch{order:0}.searchrow .sitesearch .ss-field{display:block}}
