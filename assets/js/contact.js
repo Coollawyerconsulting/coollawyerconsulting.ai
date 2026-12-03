@@ -29,6 +29,7 @@
       "Summary of the matter:",
       v("f-summary")
     ];
+    lines.push("", "Privacy notice: I have read https://coollawyerconsulting.ai/privacy-policy.html");
     var body = lines.join("\n");
     var subject = "Introductory call request: " + v("f-company");
     var short = body;

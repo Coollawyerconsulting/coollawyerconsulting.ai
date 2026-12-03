@@ -146,3 +146,4 @@ footer.site a.li-follow,footer.site a.li-follow span{color:#0a4f96}
 .ss-none{margin:.5rem .7rem;font-size:.88rem}
 @media(max-width:900px){.sitesearch{order:3;flex:1 1 100%;max-width:none}.sitesearch .ss-toggle{display:inline-block;position:absolute;right:0;top:-2.4rem}.sitesearch .ss-field{display:none}.sitesearch.open .ss-field{display:block}.ss-results{min-width:0}}
 .ss-results a strong{color:#0b1220}
+.collectnote{background:#eef4fb;border-left:4px solid #2b95ff;padding:.2rem 1rem;margin:1rem 0;border-radius:6px}.collectnote p{margin:.6rem 0;font-size:.95rem}
