@@ -1,0 +1,89 @@
+/* Animated brand title on the home page. Self-hosted font, no third-party requests. */
+@font-face{font-family:"Crimson Pro";font-weight:400;font-style:normal;font-display:swap;src:url("../fonts/crimson-pro-400.woff2") format("woff2")}
+.introhero{--hero-blue:#2b95ff;--hero-top:#1b212b;--hero-bottom:#080b10;
+  background:radial-gradient(circle at 25% 40%,var(--hero-top) 0%,var(--hero-bottom) 100%);
+  color:#e9eef5;overflow:hidden;display:block;text-align:center;padding:clamp(1.2rem,3vh,2.4rem) 0 clamp(1.6rem,4vh,2.8rem)}
+.introhero .wrap{width:100%}
+.brandmark{margin:0 auto;width:max-content;max-width:100%;display:flex;flex-direction:column;align-items:flex-start;color:var(--hero-blue);
+  font-family:"Crimson Pro","Minion Pro","High Tower Text",Georgia,"Times New Roman",serif;font-weight:400;
+  font-size:clamp(2.6rem,min(8vw,12.5vh),6.6rem);line-height:.96;letter-spacing:-.01em;user-select:none}
+.brandmark .brand-line{display:flex;align-items:baseline;position:relative}
+.brandmark .char-slot{display:inline-block;transform-origin:bottom center;will-change:transform,opacity}
+.brandmark .big-c{font-size:1.75em;line-height:.8}
+.brandmark .hanging-c{position:relative;z-index:2;transform-origin:50% 14%}
+.brandmark .coin{display:inline-block;transform-origin:50% 50%;will-change:transform}
+.brandmark .reg{display:inline-block;font-size:.5em;line-height:1;vertical-align:baseline;transform:translateY(-.8em);margin-left:.05em;font-weight:400}
+.introhero .tagline{margin:clamp(.8rem,2.2vh,1.6rem) 0 0;white-space:nowrap;font-family:"Crimson Pro","Minion Pro","High Tower Text",Georgia,serif;font-weight:400;
+  font-size:clamp(1.05rem,min(2.7vw,4.3vh),2.1rem);line-height:1.35;color:var(--hero-blue)}
+.introhero .intro-rest{margin:clamp(1rem,3vh,1.8rem) auto 0;max-width:60rem}
+.introhero h1{font-family:var(--serif);color:#fff;font-size:clamp(.9rem,1.5vw,1.1rem);line-height:1.35;margin:0 auto .5rem;max-width:40em;font-weight:400}
+.introhero p.lede{font-size:.95rem;color:#c9d1db;max-width:40em;margin:0 auto 1.4rem}
+.introhero .btn{display:none}
+.introhero .btn:hover{background:#4a9fff;color:#fff}
+.introhero .btn.ghost{background:transparent;color:#fff;border:1px solid #7f93ab}
+.introhero .btn.ghost:hover{background:rgba(255,255,255,.08)}
+/* Only hidden while the first-visit animation is about to play */
+.intro-on .brandmark .char-slot,.intro-on .introhero .tagline,.intro-on .introhero .intro-rest{opacity:0}
+.introhero .tagline,.introhero .intro-rest{transition:opacity .9s ease,transform .9s cubic-bezier(.22,1,.36,1)}
+.intro-on .introhero .tagline,.intro-on .introhero .intro-rest{transform:translateY(14px)}
+.intro-on .introhero .tagline.is-visible,.intro-on .introhero .intro-rest.is-visible{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.introhero .tagline,.introhero .intro-rest{transition:none}}
+
+.pills{display:flex;flex-wrap:wrap;justify-content:center;gap:.8rem}
+.pills a{display:flex;align-items:center;justify-content:center;text-align:center;background:#fff;color:#0b1220;text-decoration:none;font-weight:600;font-size:1rem;line-height:1.25;padding:.8rem 1.3rem;border-radius:999px;max-width:19rem;border:2px solid #fff}
+.pills a:hover,.pills a:focus-visible{background:var(--hero-blue);color:#fff;border-color:var(--hero-blue)}
+.introhero .subnav{font-size:.85rem;color:#9aa6b5;margin:0 0 1rem}
+.introhero .subnav a{color:#c9d1db}
+.replay{background:transparent;color:#9aa6b5;border:1px solid #3a4452;border-radius:999px;padding:.35rem .9rem;font-size:.8rem;cursor:pointer}
+.replay:hover{color:#fff;border-color:#9aa6b5}
+
+.herofoot{margin-top:clamp(1rem,3vh,2rem);padding-top:.8rem;border-top:1px solid #2a323d;width:100%;max-width:60rem}
+.herofoot .subnav{margin:0 0 .3rem}
+.herofoot .fineprint{margin:0;font-size:.72rem;color:#7f8b99}
+@media (max-width:640px){.introhero .tagline{white-space:normal}.brandmark{margin:0 auto}}
+
+.introhero .subnav{margin:1rem 0 0}
+
+.introhero .pills+h1{margin-top:clamp(1.2rem,3.5vh,2rem)}
+
+/* inner pages: same look as the home hero, compact, no top bar */
+.pagehero{background:radial-gradient(ellipse at 50% 0%,var(--hero-top,#1b212b) 0%,var(--hero-bottom,#080b10) 80%);padding:clamp(1.4rem,4vh,2.4rem) 0 clamp(1.4rem,4vh,2.2rem);text-align:center;--hero-blue:#2b95ff}
+.pagehero .wrap{display:flex;flex-direction:column;align-items:center}
+.pbrand{font-family:"Crimson Pro","Minion Pro","High Tower Text",Georgia,serif;font-weight:400;color:#fff;text-decoration:none;font-size:clamp(2rem,5.5vw,3.4rem);line-height:1.05;display:flex;flex-wrap:wrap;justify-content:center;gap:0 .3em}
+.pbrand .pbc{font-size:1.75em;line-height:.8}
+.pbrand .reg{display:inline-block;font-size:.3em;line-height:1;vertical-align:baseline;transform:translateY(-1.6em);margin-left:.08em;font-weight:400}
+.ptag{margin:.7rem 0 1.1rem;color:#c9d1db;font-family:"Crimson Pro",Georgia,serif;font-size:clamp(1rem,2.4vw,1.5rem)}
+.pagehero .pills a{font-size:.95rem;padding:.65rem 1.1rem}
+@media print{.pagehero{display:none}}
+.crumbs{background:#05070b;color:#9aa6b5;font-size:.8rem;padding:.4rem 0}
+.crumbs a{color:#c9d1db;text-decoration:none}.crumbs a:hover{color:#fff;text-decoration:underline}
+@media print{.crumbs{display:none}}
+.crumbs{margin:0}
+.pbrand{color:#2b95ff}.ptag{color:#2b95ff}
+.pagehero .pills{gap:.6rem;max-width:62rem}
+.pagehero .pills a{font-size:.85rem;padding:.55rem .9rem;max-width:16rem}
+.introhero .pills{max-width:70rem;margin-left:auto;margin-right:auto}.introhero .pills a{font-size:.9rem;padding:.7rem 1.05rem}.introhero .intro-rest{max-width:70rem}.introhero .intro-rest h1,.introhero .intro-rest .lede{max-width:40em}
+.crumbs .wrap{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap}
+.crumbs nav{font-size:.82rem}
+.topnav,.topnav .sub{list-style:none;margin:0;padding:0}
+.topnav{display:flex;gap:1.3rem;align-items:center}
+.topnav>li{position:relative}
+.topnav a{color:#e6ebf2;text-decoration:none;font-weight:600}
+.topnav a:hover,.topnav a:focus-visible{color:#fff;text-decoration:underline}
+.topnav .has-sub>a:after{content:" \25BE";font-size:.75em}
+.topnav .sub{display:none;position:absolute;right:0;top:100%;background:#fff;border-radius:10px;min-width:19rem;padding:.4rem;box-shadow:0 8px 24px rgba(0,0,0,.35);z-index:50}
+.topnav .has-sub:hover .sub,.topnav .has-sub:focus-within .sub{display:block}
+.topnav .sub a{display:block;color:#0b1220;padding:.55rem .8rem;border-radius:8px;font-weight:600}
+.topnav .sub a:hover,.topnav .sub a:focus-visible{background:#2b95ff;color:#fff;text-decoration:none}
+.pills a.book{background:#2b95ff;border-color:#2b95ff;color:#fff}.pills a.book:hover,.pills a.book:focus-visible{background:#fff;color:#0b1220;border-color:#fff}
+
+/* accessibility */
+.intro-skip{display:none}
+.intro-on .intro-skip{display:inline-block;position:absolute;top:.6rem;right:.8rem;background:#fff;color:#0b1220;border:2px solid #fff;border-radius:999px;padding:.4rem .9rem;font:600 .85rem Inter,system-ui,sans-serif;cursor:pointer;z-index:5}
+.intro-skip:focus-visible,.introhero a:focus-visible,.pagehero a:focus-visible,.crumbs a:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.introhero{position:relative}
+.pills a:hover,.pills a:focus-visible{background:#1560bd;color:#fff;border-color:#fff}
+.pills a.book{background:#1560bd;border-color:#1560bd;color:#fff}
+.pills a.book:hover,.pills a.book:focus-visible{background:#fff;color:#0b1220;border-color:#fff}
+.topnav .sub a:hover,.topnav .sub a:focus-visible{background:#1560bd;color:#fff;outline:3px solid #fff;outline-offset:-3px}
+.topnav .has-sub:focus-within .sub{display:block}
