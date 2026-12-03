@@ -133,7 +133,7 @@ footer.site a.li-follow,footer.site a.li-follow span{color:#0a4f96}
 .sitesearch .ss-toggle{display:none;background:none;border:0;color:#e6ebf2;cursor:pointer;padding:.3rem}
 .sitesearch .ss-field{position:relative}
 .sitesearch .ss-icon{position:absolute;left:.6rem;top:50%;transform:translateY(-50%);pointer-events:none}
-.sitesearch input{width:100%;box-sizing:border-box;font:inherit;font-size:.9rem;padding:.45rem .8rem .45rem 2.2rem;border-radius:999px;border:1px solid #3b4a5f;background:#0f1722;color:#fff}
+.sitesearch input{width:100%;box-sizing:border-box;font:inherit;font-size:.9rem;padding:.45rem .8rem .45rem .9rem;border-radius:999px;border:1px solid #3b4a5f;background:#0f1722;color:#fff}
 .sitesearch input::placeholder{color:#a9b8cb}
 .sitesearch input:focus{outline:3px solid #2b95ff;outline-offset:1px}
 .ss-results{position:absolute;left:0;right:0;top:calc(100% + .4rem);background:#fff;color:#0b1220;border-radius:12px;box-shadow:0 8px 24px rgba(0,0,0,.35);max-height:24rem;overflow:auto;z-index:60;padding:.3rem;min-width:min(26rem,calc(100vw - 2rem))}
