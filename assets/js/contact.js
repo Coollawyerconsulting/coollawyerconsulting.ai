@@ -49,3 +49,22 @@
       : "Your email program should open with your message ready to send. If nothing opens, write to " + TO + " and include the same details.";
   });
 })();
+
+(function () {
+  var f = document.getElementById("newsform");
+  if (!f) return;
+  var msg = document.getElementById("newsmsg");
+  var TO = String.fromCharCode(106,117,100,105,116,104,46,115,105,108,118,101,114) + String.fromCharCode(64) + String.fromCharCode(99,111,111,108,108,97,119,121,101,114,99,111,110,115,117,108,116,105,110,103,46,97,105);
+  f.addEventListener("submit", function (e) {
+    e.preventDefault();
+    var em = document.getElementById("n-email").value.trim();
+    if (!em || em.indexOf("@") < 1) { msg.textContent = "Please enter your email address."; document.getElementById("n-email").focus(); return; }
+    if (!document.getElementById("n-agree").checked) { msg.textContent = "Please check the box to agree to receive the newsletter."; return; }
+    var body = ["Newsletter signup", "Email: " + em, "Name: " + document.getElementById("n-name").value.trim(),
+      "Agreed to receive the newsletter and news emails (may opt out at any time): Yes",
+      "Date: " + new Date().toISOString().slice(0, 10), "Source: " + location.href,
+      "Privacy notice: I have read https://coollawyerconsulting.ai/privacy-policy.html"].join("\n");
+    msg.textContent = "Opening your email program. Please review and send the message.";
+    window.location.href = "mailto:" + TO + "?subject=" + encodeURIComponent("Newsletter signup") + "&body=" + encodeURIComponent(body);
+  });
+})();
