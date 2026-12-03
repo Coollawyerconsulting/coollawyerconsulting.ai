@@ -87,3 +87,8 @@
 .pills a.book:hover,.pills a.book:focus-visible{background:#fff;color:#0b1220;border-color:#fff}
 .topnav .sub a:hover,.topnav .sub a:focus-visible{background:#1560bd;color:#fff;outline:3px solid #fff;outline-offset:-3px}
 .topnav .has-sub:focus-within .sub{display:block}
+.pbrand{font-size:clamp(1.5rem,3.8vw,2.4rem)!important}
+.ptag{font-size:clamp(.85rem,1.6vw,1.05rem)!important}
+.pagehero{padding:clamp(.9rem,2.5vh,1.5rem) 0 clamp(.9rem,2.5vh,1.4rem)!important}
+.pagehero .pills a{font-size:.78rem!important;padding:.4rem .75rem!important}
+.pagehero .pills{gap:.45rem!important}
