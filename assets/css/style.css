@@ -128,3 +128,21 @@ a{text-underline-offset:2px}
 footer.site a.li-follow,footer.site a.li-follow span{color:#0a4f96}
 @media(max-width:600px){.datatable{font-size:.8rem}.datatable th,.datatable td{padding:.4rem .3rem;overflow-wrap:anywhere}}
 @media(max-width:600px){.topnav{flex-wrap:wrap;gap:.3rem 1rem;justify-content:flex-start}.topnav .has-sub>a{white-space:nowrap}.topnav .sub{min-width:0;width:min(19rem,calc(100vw - 2rem))}.topnav>li.has-sub:nth-child(2) .sub{right:auto;left:0}}
+.crumbs .wrap{position:relative}
+.sitesearch{flex:1 1 15rem;max-width:26rem;margin:0 auto;position:relative}
+.sitesearch .ss-toggle{display:none;background:none;border:0;color:#e6ebf2;cursor:pointer;padding:.3rem}
+.sitesearch .ss-field{position:relative}
+.sitesearch .ss-icon{position:absolute;left:.6rem;top:50%;transform:translateY(-50%);pointer-events:none}
+.sitesearch input{width:100%;box-sizing:border-box;font:inherit;font-size:.9rem;padding:.45rem .8rem .45rem 2.2rem;border-radius:999px;border:1px solid #3b4a5f;background:#0f1722;color:#fff}
+.sitesearch input::placeholder{color:#a9b8cb}
+.sitesearch input:focus{outline:3px solid #2b95ff;outline-offset:1px}
+.ss-results{position:absolute;left:0;right:0;top:calc(100% + .4rem);background:#fff;color:#0b1220;border-radius:12px;box-shadow:0 8px 24px rgba(0,0,0,.35);max-height:24rem;overflow:auto;z-index:60;padding:.3rem;min-width:min(26rem,calc(100vw - 2rem))}
+.ss-results[hidden]{display:none}
+.ss-results a{display:block;padding:.55rem .7rem;border-radius:8px;color:#0b1220;text-decoration:none}
+.ss-results a strong{display:block;font-size:.92rem}
+.ss-results a span{display:block;font-size:.8rem;color:#44546a;margin-top:.15rem}
+.ss-results a:hover,.ss-results a.on{background:#e6f0ff}
+.ss-results mark{background:#ffe58a;color:inherit}
+.ss-none{margin:.5rem .7rem;font-size:.88rem}
+@media(max-width:900px){.sitesearch{order:3;flex:1 1 100%;max-width:none}.sitesearch .ss-toggle{display:inline-block;position:absolute;right:0;top:-2.4rem}.sitesearch .ss-field{display:none}.sitesearch.open .ss-field{display:block}.ss-results{min-width:0}}
+.ss-results a strong{color:#0b1220}
