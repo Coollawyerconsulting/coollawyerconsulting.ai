@@ -127,3 +127,4 @@ a{text-underline-offset:2px}
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 footer.site a.li-follow,footer.site a.li-follow span{color:#0a4f96}
 @media(max-width:600px){.datatable{font-size:.8rem}.datatable th,.datatable td{padding:.4rem .3rem;overflow-wrap:anywhere}}
+.topnav .has-sub>a{white-space:nowrap}
