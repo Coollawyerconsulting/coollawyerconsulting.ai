@@ -26,6 +26,9 @@
       "Preferred days for a call: " + v("f-days"),
       "Preferred time of day and time zone: " + v("f-time"),
       "",
+      "Agrees to receive news, updates and marketing emails (may opt out at any time): " + (document.getElementById("f-news").checked ? "Yes" : "No"),
+      "Newsletter signup, I agree (may opt out at any time): " + (document.getElementById("f-letter").checked ? "Yes" : "No"),
+      "",
       "Summary of the matter:",
       v("f-summary")
     ];

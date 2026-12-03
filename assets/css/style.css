@@ -153,3 +153,12 @@ footer.site a.li-follow,footer.site a.li-follow span{color:#0a4f96}
 .searchrow .sitesearch .ss-field{display:block}
 .searchrow .ss-toggle{display:none!important}
 @media(max-width:900px){.searchrow .sitesearch{order:0}.searchrow .sitesearch .ss-field{display:block}}
+.pagehead h1{font-size:clamp(1.35rem,2.6vw,1.8rem)}
+.hero h1{font-size:clamp(1.5rem,3vw,2rem)}
+.privacylinks{font-size:1rem;font-weight:700;margin:.6rem 0}
+.privacylinks a,.linkbtn{color:#fff;text-decoration:underline}
+.linkbtn{background:none;border:0;font:inherit;font-weight:700;cursor:pointer;padding:0}
+.chk label{display:flex;gap:.6rem;align-items:flex-start;line-height:1.4}.chk input{margin-top:.25rem;width:1.1rem;height:1.1rem;flex:none}
+.cookiebar{position:fixed;left:.75rem;right:.75rem;bottom:.75rem;max-width:46rem;margin:0 auto;background:#10161f;color:#e9eef5;border:1px solid #3b4a5f;border-radius:12px;padding:.8rem 1rem;z-index:80;box-shadow:0 8px 24px rgba(0,0,0,.4);display:flex;gap:1rem;align-items:center;flex-wrap:wrap}
+.cookiebar[hidden]{display:none}.cookiebar p{margin:0;font-size:.88rem;flex:1 1 18rem}.cookiebar a{color:#8fc4ff}
+.cb-btns{display:flex;gap:.5rem;flex-wrap:wrap}.cb-btns button{font:inherit;font-size:.85rem;font-weight:700;padding:.45rem .8rem;border-radius:999px;border:1px solid #2b95ff;background:#2b95ff;color:#06101c;cursor:pointer}.cb-btns button:nth-child(n+2){background:transparent;color:#fff}
