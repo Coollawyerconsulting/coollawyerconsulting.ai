@@ -178,3 +178,5 @@ body{font-size:15.5px}
 main h1:not(.introhero h1),.pagehead h1,.hero h1{font-size:1.5rem!important;line-height:1.25!important}
 main h2,.newsletter h2,.contactbox h2{font-size:1.25rem!important;line-height:1.3!important}
 main h3,.card h3,.newsitem h3,.cred h3{font-size:1.05rem!important;line-height:1.35!important}
+.card h2{font-size:1.05rem!important;line-height:1.35!important;margin:0 0 .4rem}
+main p a:not(.btn):not(.li-follow):not(.more),main li a,.crumbs nav:first-child a,.collectnote a,.note a{text-decoration:underline;text-underline-offset:2px}
