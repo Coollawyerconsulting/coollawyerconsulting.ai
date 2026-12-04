@@ -12,11 +12,12 @@
       rest = document.querySelector(".introhero .intro-rest");
 
   var HOOK = "-0.34em";
+  var K = 2 / 3; // speed-up: every duration is multiplied by this (1/3 faster)
   var anims = [];
   var track = function (a) { anims.push(a); return a; };
   var finish = function () {
     tagline.classList.add("is-visible"); rest.classList.add("is-visible");
-    setTimeout(function () { root.classList.remove("intro-on"); }, 1200);
+    setTimeout(function () { root.classList.remove("intro-on"); }, 1200 * K);
   };
   // Safety net: never leave the page hidden if something goes wrong
   var safety = setTimeout(function () { anims.forEach(function (a) { a.cancel(); });
@@ -30,18 +31,18 @@
       { transform: "translateY(" + to + ") scale(1.055, 0.87)", offset: 0.83 },
       { transform: "translateY(calc(" + to + " - 2px)) scale(0.99, 1.02)", offset: 0.93 },
       { transform: "translateY(" + to + ") scale(1, 1)", offset: 1 }
-    ], { duration: duration, easing: "linear", fill: "forwards" }));
+    ], { duration: duration * K, easing: "linear", fill: "forwards" }));
   }
   function spin(el, turns, duration, ease) {
     return track(el.animate([{ rotate: "y 0deg" }, { rotate: "y " + (turns * 360) + "deg" }],
-      { duration: duration, easing: ease || "cubic-bezier(0.3, 0.7, 0.4, 1)", fill: "forwards" }));
+      { duration: duration * K, easing: ease || "cubic-bezier(0.3, 0.7, 0.4, 1)", fill: "forwards" }));
   }
   function hangSwing(duration) {
     return track(c2.animate([
       { transform: "translateY(calc(-65vh + " + HOOK + ")) scale(0.97, 1.05)", offset: 0, easing: "cubic-bezier(0.5, 0, 0.9, 0.55)" },
       { transform: "translateY(" + HOOK + ") scale(1, 1)", offset: 0.72 },
       { transform: "translateY(" + HOOK + ")" }
-    ], { duration: duration, easing: "linear", fill: "forwards" }));
+    ], { duration: duration * K, easing: "linear", fill: "forwards" }));
   }
   // Slips a little, then lets go
   function slip(duration) {
@@ -50,7 +51,7 @@
       { transform: "translateY(calc(" + HOOK + " + 0.05em))", offset: 0.35 },
       { transform: "translateY(calc(" + HOOK + " + 0.02em))", offset: 0.55 },
       { transform: "translateY(calc(" + HOOK + " + 0.08em))", offset: 1 }
-    ], { duration: duration, easing: "ease-in-out", fill: "forwards" }));
+    ], { duration: duration * K, easing: "ease-in-out", fill: "forwards" }));
   }
   function letGo(duration) {
     return track(c2.animate([
@@ -58,7 +59,7 @@
       { transform: "translateY(0px) scale(1, 1)", offset: 0.78 },
       { transform: "translateY(0px) scale(1.04, 0.93)", offset: 0.89 },
       { transform: "translateY(0px) scale(1, 1)", offset: 1 }
-    ], { duration: duration, easing: "ease-out", fill: "forwards" }));
+    ], { duration: duration * K, easing: "ease-out", fill: "forwards" }));
   }
 
   async function run() {
