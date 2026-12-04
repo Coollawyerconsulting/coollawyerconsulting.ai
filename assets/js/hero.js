@@ -1,4 +1,4 @@
-/* First-visit intro for the home page title. Plays once per browser, skipped for reduced motion.
+/* First-visit intro for the home page title. Plays on every visit, skipped for reduced motion.
    Add #intro to the address to watch it again. */
 (function () {
   var root = document.documentElement;
@@ -16,7 +16,6 @@
   var track = function (a) { anims.push(a); return a; };
   var finish = function () {
     tagline.classList.add("is-visible"); rest.classList.add("is-visible");
-    try { localStorage.setItem("cl_intro", "1"); } catch (e) {}
     setTimeout(function () { root.classList.remove("intro-on"); }, 1200);
   };
   // Safety net: never leave the page hidden if something goes wrong
