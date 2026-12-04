@@ -12,7 +12,7 @@
       rest = document.querySelector(".introhero .intro-rest");
 
   var HOOK = "-0.34em";
-  var K = 2 / 3; // speed-up: every duration is multiplied by this (1/3 faster)
+  var K = 4 / 9; // speed-up: every duration is multiplied by this (two rounds of 1/3 faster)
   var anims = [];
   var track = function (a) { anims.push(a); return a; };
   var finish = function () {

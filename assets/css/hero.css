@@ -24,7 +24,7 @@
 .introhero .btn.ghost:hover{background:rgba(255,255,255,.08)}
 /* Only hidden while the first-visit animation is about to play */
 .intro-on .brandmark .char-slot,.intro-on .introhero .tagline,.intro-on .introhero .intro-rest{opacity:0}
-.introhero .tagline,.introhero .intro-rest{transition:opacity .6s ease,transform .6s cubic-bezier(.22,1,.36,1)}
+.introhero .tagline,.introhero .intro-rest{transition:opacity .4s ease,transform .4s cubic-bezier(.22,1,.36,1)}
 .intro-on .introhero .tagline,.intro-on .introhero .intro-rest{transform:translateY(14px)}
 .intro-on .introhero .tagline.is-visible,.intro-on .introhero .intro-rest.is-visible{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){.introhero .tagline,.introhero .intro-rest{transition:none}}
