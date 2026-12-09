@@ -180,3 +180,5 @@ main h2,.newsletter h2,.contactbox h2{font-size:1.25rem!important;line-height:1.
 main h3,.card h3,.newsitem h3,.cred h3{font-size:1.05rem!important;line-height:1.35!important}
 .card h2{font-size:1.05rem!important;line-height:1.35!important;margin:0 0 .4rem}
 main p a:not(.btn):not(.li-follow):not(.more),main li a,.crumbs nav:first-child a,.collectnote a,.note a{text-decoration:underline;text-underline-offset:2px}
+
+.faq{margin-top:2.2rem;border-top:1px solid var(--line);padding-top:1.2rem}.faq .faqitem{margin:1.2rem 0}.faq h3{font-size:1.1rem;margin:0 0 .4rem}.faq ol,.faq ul{margin:.4rem 0 .8rem;padding-left:1.3rem}
